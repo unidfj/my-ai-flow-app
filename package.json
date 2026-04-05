@@ -1,0 +1,23 @@
+{
+  "name": "my-ai-flow-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "dev": "pnpm --filter @my-ai-flow/desktop start",
+    "dev:docs": "pnpm --filter @my-ai-flow/docs dev",
+    "build": "pnpm -r --if-present build",
+    "lint": "pnpm -r --if-present lint",
+    "spellcheck": "cspell \"**/*.{ts,tsx,js,jsx,md,mdx,json,yml,yaml}\"",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.37.0",
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
+    "cspell": "9.4.0",
+    "eslint": "^9.37.0",
+    "husky": "^9.1.7",
+    "typescript-eslint": "^8.44.1"
+  }
+}

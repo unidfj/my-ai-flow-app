@@ -1,0 +1,21 @@
+{
+  "version": "0.2",
+  "language": "en,zh-CN",
+  "ignorePaths": [
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/.vite/**",
+    "**/.rspress/**",
+    "**/*.lock",
+    "apps/desktop/package-lock.json",
+    "apps/desktop/pnpm-lock.yaml"
+  ],
+  "words": [
+    "LangGraph",
+    "miaomiaoAPI",
+    "Ollama",
+    "RSPress",
+    "Tailwindcss",
+    "XYFlow"
+  ]
+}

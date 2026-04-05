@@ -1,0 +1,12 @@
+{
+  "name": "@my-ai-flow/tools",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "lint": "echo tools lint placeholder",
+    "crawl:decathlon": "node scripts/decathlon-public-scraper.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.53.2"
+  }
+}
